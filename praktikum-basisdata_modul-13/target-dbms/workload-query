@@ -1,1 +1,18 @@
-
+db.produk.aggregate([
+  {
+    $lookup: {
+      from: "kategori",
+      localField: "ID_Kategori",
+      foreignField: "ID_Kategori",
+      as: "data_kategori"
+    }
+  },
+  {
+    $lookup: {
+      from: "penjual",
+      localField: "ID_Penjual",
+      foreignField: "ID_Penjual",
+      as: "data_penjual"
+    }
+  }
+])
