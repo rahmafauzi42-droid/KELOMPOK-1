@@ -1,1 +1,16 @@
+USE db_marketplace_barang_bekas
+SELECT
+    ID_Produk,
+    Nama_Produk,
+    Kondisi,
+    CAST(Harga AS DECIMAL(12,2)) AS Harga,
+    Deskripsi,
+    Foto,
+    Lokasi,
+    Berat,
+    Atribut,
+    Metadata,
+    ID_Kategori,
+    ID_Penjual
+FROM produk;
 
