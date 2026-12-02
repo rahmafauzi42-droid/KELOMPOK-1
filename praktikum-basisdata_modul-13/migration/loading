@@ -1,1 +1,11 @@
-
+mongoimport --uri="mongodb://localhost:27017" --db=marketplace_db --collection=admin --type=csv --headerline --file="admin.csv"
+mongoimport --uri="mongodb://localhost:27017" --db=marketplace_db --collection=pengguna --type=csv --headerline --file="pengguna.csv"
+mongoimport --uri="mongodb://localhost:27017" --db=marketplace_db --collection=penjual --type=csv --headerline --file="penjual.csv"
+mongoimport --uri="mongodb://localhost:27017" --db=marketplace_db --collection=pembeli --type=csv --headerline --file="pembeli.csv"
+mongoimport --uri="mongodb://localhost:27017" --db=marketplace_db --collection=produk --type=csv --headerline --file="produk.csv"
+mongoimport --uri="mongodb://localhost:27017" --db=marketplace_db --collection=kategori --type=csv --headerline --file="kategori.csv"
+mongoimport --uri="mongodb://localhost:27017" --db=marketplace_db --collection=stok --type=csv --headerline --file="stok.csv"
+mongoimport --uri="mongodb://localhost:27017" --db=marketplace_db --collection=transaksi --type=csv --headerline --file="transaksi.csv"
+mongoimport --uri="mongodb://localhost:27017" --db=marketplace_db --collection=detail_transaksi --type=csv --headerline --file="detail_transaksi.csv"
+mongoimport --uri="mongodb://localhost:27017" --db=marketplace_db --collection=pembayaran --type=csv --headerline --file="pembayaran.csv"
+mongoimport --uri="mongodb://localhost:27017" --db=marketplace_db --collection=pengiriman --type=csv --headerline --file="pengiriman.csv"
