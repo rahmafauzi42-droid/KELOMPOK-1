@@ -1,3 +1,4 @@
+Create
 _id: ObjectId('6b0fc2179d8c0dd139a57c5d'),
   ID_Produk: 4,
   Nama_Produk: 'Jaket kulit',
@@ -12,3 +13,21 @@ _id: ObjectId('6b0fc2179d8c0dd139a57c5d'),
   ID_Kategori: 1,
   ID_Penjual: 1
 
+Read
+db.produk.find()
+
+Update
+db.produk.updateOne(
+  { ID_Produk: 4 },
+  {
+    $set: {
+      Harga: 175000,
+      Kondisi: "Sangat Baik"
+    }
+  }
+)
+
+Delete
+db.produk.deleteOne({
+  ID_Produk: 4
+})
