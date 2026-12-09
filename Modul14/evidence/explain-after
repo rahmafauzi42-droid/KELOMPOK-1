@@ -1,1 +1,33 @@
+USE marketplace_barang_bekas;
+
+-- Membuat indeks jika belum tersedia
+CREATE INDEX idx_nama_produk
+ON produk (Nama_Produk);
+
+-- Memeriksa indeks
+SHOW INDEX FROM produk;
+
+-- Menguji query setelah optimisasi
+EXPLAIN
+SELECT
+    id_produk,
+    nama_produk,
+    id_kategori,
+    harga,
+    Nama_Produk
+FROM produk
+WHERE Nama_Produk = 'Tersedia'
+LIMIT 10;
+
+-- Mengukur statistik eksekusi
+EXPLAIN ANALYZE
+SELECT
+    id_produk,
+    nama_produk,
+    id_kategori,
+    harga,
+    Nama_Produk
+FROM produk
+WHERE Nama_Produk = 'Tersedia'
+LIMIT 10;
 
