@@ -1,1 +1,31 @@
-0
+USE marketplace_barang_bekas;
+
+-- Melihat struktur tabel
+DESCRIBE produk;
+
+-- Melihat indeks yang sudah tersedia
+SHOW INDEX FROM produk;
+
+-- Menguji query sebelum optimisasi
+EXPLAIN
+SELECT
+    id_produk,
+    nama_produk,
+    id_kategori,
+    harga,
+    Nama_Produk
+FROM produk
+WHERE Nama_Produk = 'Tersedia'
+LIMIT 10;
+
+-- Mengukur statistik eksekusi
+EXPLAIN ANALYZE
+SELECT
+    id_produk,
+    nama_produk,
+    id_kategori,
+    harga,
+    Nama_Produk
+FROM produk
+WHERE Nama_Produk = 'Tersedia'
+LIMIT 10;
