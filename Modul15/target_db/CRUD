@@ -1,0 +1,31 @@
+SELECT
+use("marketplace_barang_bekas");
+
+db.produk.find({
+    status: "Tersedia"
+});
+
+INSERT
+db.produk.insertOne({
+    id_produk: "P006",
+    nama_produk: "Laptop Bekas",
+    kategori: "Elektronik",
+    harga: 2500000,
+    kondisi: "Bekas",
+    status: "Tersedia"
+});
+
+UPDATE
+db.produk.updateOne(
+    { id_produk: "P006" },
+    {
+        $set: {
+            harga: 2300000
+        }
+    }
+);
+
+DELETE
+db.produk.deleteOne({
+    id_produk: "P006"
+});
